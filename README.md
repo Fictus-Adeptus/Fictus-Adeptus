@@ -36,7 +36,7 @@ I build interactive software around data, machine learning, and practical decisi
 
   <tr>
     <td width="50%" valign="top">
-      <h3>ATLAS</h3>
+      <h3><a href="https://github.com/Fictus-Adeptus/ATLAS">ATLAS</a></h3>
       <strong>Natural language entity retrieval</strong>
       <p>A French-language search interface for encyclopedic entities. Combines BM25 lexical retrieval and MiniLM semantic embeddings with adjustable hybrid ranking, result comparison, and retrieval evaluation.</p>
       <p>
@@ -44,10 +44,10 @@ I build interactive software around data, machine learning, and practical decisi
         <img alt="ONNX" src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white">
         <img alt="NLP" src="https://img.shields.io/badge/NLP-147D76?style=flat-square">
       </p>
-      <em>Local NLP research project</em>
+      <a href="https://github.com/Fictus-Adeptus/ATLAS">Explore ATLAS →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>CROSSWALK</h3>
+      <h3><a href="https://github.com/Fictus-Adeptus/Crosswalk">CROSSWALK</a></h3>
       <strong>Computer vision &amp; pedestrian detection</strong>
       <p>An interactive research dashboard comparing HOG + SVM and YOLOv8 on the Penn–Fudan pedestrian dataset. Explores domain transfer, precision-recall metrics, contrast enhancement, and annotated image inspections.</p>
       <p>
@@ -55,7 +55,7 @@ I build interactive software around data, machine learning, and practical decisi
         <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
         <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square">
       </p>
-      <em>Local computer vision research project</em>
+      <a href="https://github.com/Fictus-Adeptus/Crosswalk">Explore Crosswalk →</a>
     </td>
   </tr>
 </table>
