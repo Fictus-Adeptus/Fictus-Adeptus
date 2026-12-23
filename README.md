@@ -4,7 +4,7 @@
   <strong>AI & Machine Learning · Full-Stack Development · Intelligent Systems</strong>
 </p>
 
-I build interactive software around data, machine learning, and practical decision-making. My projects explore multi-agent architectures, predictive analytics, and real-time operations dashboards, with an emphasis on making complex systems easy to use.
+I build interactive software around data, machine learning, and practical decision-making. My projects explore multi-agent architectures, predictive analytics, natural language processing, computer vision, and real-time operations dashboards, with an emphasis on making complex systems easy to use.
 
 ## Featured projects
 
@@ -33,6 +33,31 @@ I build interactive software around data, machine learning, and practical decisi
       <a href="https://github.com/Fictus-Adeptus/Sentinel">Explore Sentinel →</a>
     </td>
   </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ATLAS</h3>
+      <strong>Natural language entity retrieval</strong>
+      <p>A French-language search interface for encyclopedic entities. Combines BM25 lexical retrieval and MiniLM semantic embeddings with adjustable hybrid ranking, result comparison, and retrieval evaluation.</p>
+      <p>
+        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+        <img alt="ONNX" src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white">
+        <img alt="NLP" src="https://img.shields.io/badge/NLP-147D76?style=flat-square">
+      </p>
+      <em>Local NLP research project</em>
+    </td>
+    <td width="50%" valign="top">
+      <h3>CROSSWALK</h3>
+      <strong>Computer vision &amp; pedestrian detection</strong>
+      <p>An interactive research dashboard comparing HOG + SVM and YOLOv8 on the Penn–Fudan pedestrian dataset. Explores domain transfer, precision-recall metrics, contrast enhancement, and annotated image inspections.</p>
+      <p>
+        <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+        <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+        <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square">
+      </p>
+      <em>Local computer vision research project</em>
+    </td>
+  </tr>
 </table>
 
 ## Technology stack
@@ -59,6 +84,9 @@ I build interactive software around data, machine learning, and practical decisi
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black)
 ![XGBoost](https://img.shields.io/badge/XGBoost-1B6A9C?style=for-the-badge)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2C7A4B?style=for-the-badge)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 **Development tools**
 
@@ -72,6 +100,8 @@ I build interactive software around data, machine learning, and practical decisi
 
 - Machine learning for prediction and risk assessment
 - Multi-agent systems and AI-assisted decision-making
+- Natural language retrieval and semantic search
+- Computer vision, object detection, and domain adaptation
 - Real-time analytics and operational visualization
 - Full-stack applications with intuitive user experiences
 
