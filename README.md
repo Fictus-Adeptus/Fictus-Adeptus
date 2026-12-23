@@ -11,7 +11,7 @@ I am a **Data & AI Engineer** working across data pipelines, predictive modeling
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/pfa-customer-intelligence/customer-intelligence-core">CUSTOMER INTELLIGENCE CORE</a></h3>
+      <h3><a href="https://github.com/Fictus-Adeptus/customer-intelligence-core">CUSTOMER INTELLIGENCE CORE</a></h3>
       <strong>Data engineering &amp; customer analytics</strong>
       <p>Team project for customer churn, CLV, risk, and segmentation. My contributions include MinIO Bronze/Silver storage, dbt Gold transformations, Airflow orchestration, customer exploration, and decision dashboards.</p>
       <p>
@@ -19,10 +19,11 @@ I am a **Data & AI Engineer** working across data pipelines, predictive modeling
         <img alt="dbt" src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white">
         <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
       </p>
-      <a href="https://github.com/pfa-customer-intelligence/customer-intelligence-core">Explore Customer Intelligence →</a>
+      <p><img alt="Work in progress" src="https://img.shields.io/badge/Status-Work_in_progress-E0A326?style=flat-square"></p>
+      <a href="https://github.com/Fictus-Adeptus/customer-intelligence-core">Portfolio repository</a> · <a href="https://github.com/pfa-customer-intelligence/customer-intelligence-core">Team project →</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/pfa-customer-intelligence/health-assistant-rag">HEALTH ASSISTANT RAG</a></h3>
+      <h3><a href="https://github.com/Fictus-Adeptus/health-assistant-rag">HEALTH ASSISTANT RAG</a></h3>
       <strong>Retrieval-augmented generation &amp; NLP</strong>
       <p>Team project for an informational hypertension assistant. My contributions include semantic document retrieval, source-grounded RAG answers, and document search, summarization, and classification workflows.</p>
       <p>
@@ -30,7 +31,8 @@ I am a **Data & AI Engineer** working across data pipelines, predictive modeling
         <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
         <img alt="Ollama" src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white">
       </p>
-      <a href="https://github.com/pfa-customer-intelligence/health-assistant-rag">Explore Health Assistant →</a>
+      <p><img alt="Work in progress" src="https://img.shields.io/badge/Status-Work_in_progress-E0A326?style=flat-square"></p>
+      <a href="https://github.com/Fictus-Adeptus/health-assistant-rag">Portfolio repository</a> · <a href="https://github.com/pfa-customer-intelligence/health-assistant-rag">Team project →</a>
     </td>
   </tr>
 </table>
